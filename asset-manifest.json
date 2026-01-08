@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ecart-react/static/css/main.153e59c4.css",
+    "main.js": "/ecart-react/static/js/main.ca66e2e7.js",
+    "static/js/453.3f97dee2.chunk.js": "/ecart-react/static/js/453.3f97dee2.chunk.js",
+    "index.html": "/ecart-react/index.html",
+    "main.153e59c4.css.map": "/ecart-react/static/css/main.153e59c4.css.map",
+    "main.ca66e2e7.js.map": "/ecart-react/static/js/main.ca66e2e7.js.map",
+    "453.3f97dee2.chunk.js.map": "/ecart-react/static/js/453.3f97dee2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.153e59c4.css",
+    "static/js/main.ca66e2e7.js"
+  ]
+}
